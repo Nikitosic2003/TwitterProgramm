@@ -26,7 +26,7 @@ public class ChatController {
         return chatService.getChatsByUserId(userId);
     }
 
-    @DeleteMapping(path = "{id}")
+    @DeleteMapping(path = "{id }")
     public void deleteChat(@PathVariable Long id) {
         chatService.deleteChat(id);
     }
